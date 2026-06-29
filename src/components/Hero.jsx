@@ -1,5 +1,4 @@
 import React from 'react';
-import { ShoppingBag, Sparkles, ShieldCheck, Zap, ArrowRight, Activity, Droplet } from 'lucide-react';
 
 export default function Hero() {
     return (
@@ -18,7 +17,7 @@ export default function Hero() {
                     <div className="space-y-8 lg:col-span-7 text-center lg:text-left">
                         {/* Tagline Badge */}
                         <div className="inline-flex items-center gap-2 rounded-full bg-slate-900 border border-slate-800 px-4 py-1.5 text-xs font-medium text-blue-400 tracking-wider uppercase backdrop-blur-md">
-                            <Sparkles className="h-3.5 w-3.5 text-cyan-400 animate-spin [animation-duration:4s]" />
+                            <span className="text-cyan-400 font-bold inline-block animate-spin [animation-duration:4s]">✦</span>
                             <span>The New Era of Fabric Care</span>
                         </div>
 
@@ -38,9 +37,8 @@ export default function Hero() {
                         {/* Call to Actions */}
                         <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-2">
                             <button className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-500 to-cyan-500 px-8 py-4 text-sm font-semibold text-slate-950 shadow-xl shadow-cyan-500/10 hover:opacity-95 transition-all duration-300 transform hover:-translate-y-0.5">
-                                <ShoppingBag className="h-4 w-4" />
-                                Shop Zain Wash Series
-                                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                                <span>Shop Zain Wash Series</span>
+                                <span className="transition-transform group-hover:translate-x-1 font-bold">&rarr;</span>
                             </button>
                             <button className="inline-flex items-center justify-center rounded-xl border border-slate-800 bg-slate-900/40 hover:bg-slate-900/80 px-8 py-4 text-sm font-semibold text-slate-300 hover:text-white backdrop-blur-md transition duration-300">
                                 Explore Tech Ecosystem
@@ -75,7 +73,7 @@ export default function Hero() {
                             <div className="flex justify-between items-center relative z-10">
                                 <span className="text-[10px] font-mono tracking-widest text-slate-500">SYS // ULTRA-CLEAN X1</span>
                                 <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-blue-500/10 text-blue-400 text-[10px] font-bold tracking-wider uppercase border border-blue-500/20">
-                                    <Activity className="h-3 w-3 animate-pulse" /> AI Active
+                                    <span className="inline-block w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" /> AI Active
                                 </span>
                             </div>
 
@@ -93,8 +91,8 @@ export default function Hero() {
                             {/* Floating Contextual Tech Stats */}
                             <div className="grid grid-cols-2 gap-3 relative z-10">
                                 <div className="flex items-center gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-800/50 backdrop-blur-sm">
-                                    <div className="p-2 rounded-lg bg-cyan-950 border border-cyan-800/30 text-cyan-400">
-                                        <Droplet className="h-4 w-4" />
+                                    <div className="w-8 h-8 shrink-0 flex items-center justify-center rounded-lg bg-cyan-950 border border-cyan-800/30 text-cyan-400 font-bold text-xs">
+                                        💧
                                     </div>
                                     <div className="text-left">
                                         <p className="text-xs font-semibold text-slate-200">HydroSmart™</p>
@@ -102,8 +100,8 @@ export default function Hero() {
                                     </div>
                                 </div>
                                 <div className="flex items-center gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-800/50 backdrop-blur-sm">
-                                    <div className="p-2 rounded-lg bg-amber-950 border border-amber-800/30 text-amber-400">
-                                        <Zap className="h-4 w-4" />
+                                    <div className="w-8 h-8 shrink-0 flex items-center justify-center rounded-lg bg-amber-950 border border-amber-800/30 text-amber-400 font-bold text-xs">
+                                        ⚡
                                     </div>
                                     <div className="text-left">
                                         <p className="text-xs font-semibold text-slate-200">EcoInverter</p>
