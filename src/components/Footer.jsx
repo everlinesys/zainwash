@@ -1,5 +1,4 @@
 import React from 'react';
-import { Facebook, Twitter, Instagram, Youtube, Mail, Phone, MapPin, ShieldCheck } from 'lucide-react';
 
 export default function Footer() {
     const currentYear = new Date().getFullYear();
@@ -102,17 +101,17 @@ export default function Footer() {
                     <div className="col-span-2 md:col-span-4 lg:col-span-1 space-y-4">
                         <h4 className="text-xs font-semibold text-slate-400 tracking-wider uppercase">Contact Us</h4>
                         <ul className="space-y-3 text-sm text-slate-400">
-                            <li className="flex items-start gap-2">
-                                <Phone className="h-4 w-4 text-blue-500 shrink-0 mt-0.5" />
-                                <span>1-800-ZAIN-WASH</span>
+                            <li className="flex flex-col">
+                                <span className="text-[10px] uppercase font-bold tracking-wider text-blue-500">Call</span>
+                                <span className="text-white">1-800-ZAIN-WASH</span>
                             </li>
-                            <li className="flex items-start gap-2">
-                                <Mail className="h-4 w-4 text-blue-500 shrink-0 mt-0.5" />
+                            <li className="flex flex-col">
+                                <span className="text-[10px] uppercase font-bold tracking-wider text-blue-500">Email</span>
                                 <span>support@zainwash.com</span>
                             </li>
-                            <li className="flex items-start gap-2">
-                                <MapPin className="h-4 w-4 text-blue-500 shrink-0 mt-0.5" />
-                                <span>100 Appliance Blvd, Suite 400, Chicago, IL</span>
+                            <li className="flex flex-col">
+                                <span className="text-[10px] uppercase font-bold tracking-wider text-blue-500">HQ Address</span>
+                                <span className="leading-snug">100 Appliance Blvd, Suite 400, Chicago, IL</span>
                             </li>
                         </ul>
                     </div>
@@ -132,23 +131,23 @@ export default function Footer() {
                         </div>
                     </div>
 
-                    {/* Social Icons & Secure Seal */}
+                    {/* Text Social Links & Secure Seal */}
                     <div className="flex items-center gap-6">
-                        {/* Social Links */}
-                        <div className="flex gap-4">
-                            <a href="#facebook" className="text-slate-500 hover:text-white transition" aria-label="Facebook"><Facebook className="h-4 w-4" /></a>
-                            <a href="#instagram" className="text-slate-500 hover:text-white transition" aria-label="Instagram"><Instagram className="h-4 w-4" /></a>
-                            <a href="#twitter" className="text-slate-500 hover:text-white transition" aria-label="Twitter"><Twitter className="h-4 w-4" /></a>
-                            <a href="#youtube" className="text-slate-500 hover:text-white transition" aria-label="YouTube"><Youtube className="h-4 w-4" /></a>
+                        {/* Text Social Links */}
+                        <div className="flex gap-4 text-xs font-medium tracking-wide uppercase text-slate-500">
+                            <a href="#facebook" className="hover:text-white transition">FB</a>
+                            <a href="#instagram" className="hover:text-white transition">IG</a>
+                            <a href="#twitter" className="hover:text-white transition">TW</a>
+                            <a href="#youtube" className="hover:text-white transition">YT</a>
                         </div>
 
                         {/* Trust Signal Divider */}
                         <span className="h-4 w-px bg-slate-800 hidden sm:block" />
 
-                        {/* Security Badge */}
-                        <div className="hidden sm:flex items-center gap-1.5 text-xs text-slate-500 border border-slate-800 rounded-lg px-2.5 py-1 bg-slate-900/50">
-                            <ShieldCheck className="h-3.5 w-3.5 text-emerald-500" />
-                            <span>Secure Checkout</span>
+                        {/* Security Badge (Pure CSS Representation) */}
+                        <div className="hidden sm:flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-slate-400 border border-slate-800 rounded-lg px-3 py-1.5 bg-slate-900/50">
+                            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                            <span>100% Secure System</span>
                         </div>
                     </div>
 

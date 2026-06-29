@@ -1,5 +1,5 @@
 import React from 'react'
-import HeroSection from '../components/Hero'
+import Hero from '../components/Hero'
 import Products from '../components/Products'
 import Offers from '../components/Offers'
 import Support from '../components/Support'
@@ -7,7 +7,7 @@ import Support from '../components/Support'
 export default function Home() {
     return (
         <>
-            <HeroSection />
+            <Hero />
             <Offers />
             <Products />
             <Support />
